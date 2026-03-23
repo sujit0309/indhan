@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Indhan Biogas Company</title>
+    <title>Indhan</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #e5f9e0;
+            background-color: #f4f4f4;
             color: #333;
         }
         header {
-            background: #4caf50;
+            background: #4CAF50;
             color: white;
-            padding: 10px 0;
+            padding: 10px 20px;
             text-align: center;
         }
         nav {
@@ -23,75 +23,66 @@
         }
         nav a {
             margin: 0 15px;
-            color: white;
             text-decoration: none;
-            font-weight: bold;
-        }
-        section {
-            padding: 20px;
-            margin: 20px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        button {
-            background-color: #4caf50;
             color: white;
             padding: 10px 15px;
-            border: none;
             border-radius: 5px;
-            cursor: pointer;
-            font-size: 16px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #45a049;
+        }
+        section {
+            margin: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
         }
         footer {
             text-align: center;
             padding: 10px 0;
-            background: #4caf50;
+            background: #4CAF50;
             color: white;
             position: relative;
             bottom: 0;
+            width: 100%;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Indhan – Turning Waste into Energy</h1>
-        <button onclick="alert('Get a Quote clicked!');">Get a Quote</button>
+        <h1>Welcome to Indhan</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-    <nav>
-        <a href="#about">About Us</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <section id="home">
+        <h2>Home</h2>
+        <p>Your gateway to quality services.</p>
+    </section>
     <section id="about">
         <h2>About Us</h2>
-        <p>At Indhan, our mission is to convert organic waste into renewable energy through innovative biogas solutions. We believe in sustainability and strive to create a cleaner environment.</p>
+        <p>We are dedicated to providing the best services.</p>
     </section>
     <section id="services">
         <h2>Services</h2>
-        <ul>
-            <li>Biogas Plant Installation</li>
-            <li>Maintenance Services</li>
-            <li>Consulting for Biogas Solutions</li>
-        </ul>
+        <p>Learn about the services we offer.</p>
     </section>
     <section id="projects">
-        <h2>Projects Showcase</h2>
-        <p>Explore our successful biogas projects that demonstrate our expertise in turning waste into energy.</p>
+        <h2>Projects</h2>
+        <p>Explore our previous projects.</p>
     </section>
     <section id="contact">
-        <h2>Contact Us</h2>
-        <form>
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name"><br>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"><br><br>
-            <input type="submit" value="Submit">
-        </form>
+        <h2>Contact</h2>
+        <p>Get in touch with us!</p>
     </section>
     <footer>
-        <p>&copy; 2026 Indhan Biogas Company. All rights reserved.</p>
+        <p>&copy; 2026 Indhan - All Rights Reserved</p>
     </footer>
 </body>
 </html>
