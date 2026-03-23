@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Indhan</title>
+    <link rel="stylesheet" href="styles.css">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -13,76 +14,114 @@
             color: #333;
         }
         header {
-            background: #4CAF50;
+            background-color: #4CAF50;
             color: white;
-            padding: 10px 20px;
             text-align: center;
-        }
-        nav {
-            margin: 20px 0;
-        }
-        nav a {
-            margin: 0 15px;
-            text-decoration: none;
-            color: white;
-            padding: 10px 15px;
-            border-radius: 5px;
-            transition: background 0.3s;
-        }
-        nav a:hover {
-            background: #45a049;
+            padding: 1em 0;
         }
         section {
-            margin: 20px;
             padding: 20px;
+            margin: 20px 0;
             background: white;
             border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .hero {
+            background-color: #f9f9f9;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .services { 
+            display: flex; 
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service-card {
+            background: #4CAF50;
+            color: white;
+            flex: 1;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            min-width: 280px;
         }
         footer {
             text-align: center;
-            padding: 10px 0;
-            background: #4CAF50;
-            color: white;
-            position: relative;
-            bottom: 0;
-            width: 100%;
+            padding: 10px;
+            background-color: #ddd;
+            margin-top: 20px;
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>Welcome to Indhan</h1>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#services">Services</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
+        <h1>Indhan</h1>
+        <p>Turning Waste into Energy</p>
     </header>
-    <section id="home">
-        <h2>Home</h2>
-        <p>Your gateway to quality services.</p>
+
+    <section class="hero">
+        <h2>Your Solution to Clean Energy</h2>
+        <a href="#contact" style="background-color: #4CAF50; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Get a Quote</a>
     </section>
-    <section id="about">
+
+    <section>
         <h2>About Us</h2>
-        <p>We are dedicated to providing the best services.</p>
+        <p>We provide innovative solutions to harness waste energy through our biogas plants and consulting services.</p>
     </section>
-    <section id="services">
-        <h2>Services</h2>
-        <p>Learn about the services we offer.</p>
+
+    <section>
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>Biogas Plant Installation</h3>
+                <p>Complete setup for energy generation.</p>
+            </div>
+            <div class="service-card">
+                <h3>Maintenance</h3>
+                <p>Regular checks to ensure efficiency.</p>
+            </div>
+            <div class="service-card">
+                <h3>Consulting</h3>
+                <p>Expert advice on biogas solutions.</p>
+            </div>
+        </div>
     </section>
-    <section id="projects">
+
+    <section>
         <h2>Projects</h2>
-        <p>Explore our previous projects.</p>
+        <p>Some of our recent projects:</p>
+        <img src="placeholder1.jpg" alt="Project 1" style="width: 100%;">
+        <img src="placeholder2.jpg" alt="Project 2" style="width: 100%;">
+        <img src="placeholder3.jpg" alt="Project 3" style="width: 100%;">
     </section>
+
     <section id="contact">
-        <h2>Contact</h2>
-        <p>Get in touch with us!</p>
+        <h2>Contact Us</h2>
+        <p>Email: info@indhan.com</p>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <input type="submit" value="Submit" style="background-color: #4CAF50; color: white; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer;">
+        </form>
     </section>
+
     <footer>
-        <p>&copy; 2026 Indhan - All Rights Reserved</p>
+        <p>&copy; 2026 Indhan. All rights reserved.</p>
     </footer>
+
+    <script>
+        // Smooth scrolling for links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
 </body>
 </html>
